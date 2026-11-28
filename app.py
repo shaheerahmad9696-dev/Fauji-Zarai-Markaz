@@ -5,7 +5,7 @@ from pathlib import Path
 # PAGE
 # =========================================================
 st.set_page_config(
-    page_title="Fauji Zarai Markaz",
+    page_title="Fauji Zarai Markaz Faisalabad | Agricultural Products",
     page_icon="🌾",
     layout="wide",
     initial_sidebar_state="collapsed",
